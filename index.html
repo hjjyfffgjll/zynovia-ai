@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080914">
+  <title>ZYNOVIA AI — هوش مصنوعی نسل جدید</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><span>Z</span><i></i></div>
+        <div><b>ZYNOVIA</b><small>INTELLIGENCE</small></div>
+      </div>
+      <button class="new-chat" id="newChat"><span>＋</span> گفتگوی جدید</button>
+      <div class="side-label">فضای کاری</div>
+      <button class="nav-item active"><span>✧</span> دستیار هوشمند</button>
+      <button class="nav-item" id="imageMode"><span>▧</span> تحلیل تصویر <em>SOON</em></button>
+      <button class="nav-item" id="codeMode"><span>⌘</span> دستیار کدنویسی</button>
+      <div class="side-label history-label">گفتگوهای اخیر</div>
+      <div class="history" id="history"><div class="history-empty">گفتگوی تازه‌ای ندارید</div></div>
+      <div class="sidebar-bottom">
+        <div class="upgrade-card"><div class="upgrade-icon">✦</div><b>فراتر از محدودیت‌ها</b><p>فضای هوشمند خودت را بساز.</p><span>نسخه نمایشی</span></div>
+        <div class="profile"><div class="avatar">Z</div><div><b>کاربر Zynovia</b><small>حساب شخصی</small></div><span class="dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle">☰</button>
+        <div class="model-select"><span class="status-dot"></span><b>Zynovia Intelligence</b><span class="chevron">⌄</span></div>
+        <div class="top-actions"><span class="online"><i></i> سیستم آماده</span><button class="icon-btn" title="تنظیمات">⚙</button></div>
+      </header>
+
+      <section class="welcome" id="welcome">
+        <div class="orb-wrap"><div class="orb"><div class="orb-core">Z</div><i class="orbit orbit-one"></i><i class="orbit orbit-two"></i><i class="orbit orbit-three"></i></div></div>
+        <div class="eyebrow"><span></span> YOUR NEXT-GEN AI COMPANION <span></span></div>
+        <h1>فکر کن. <span>خلق کن.</span><br>فراتر برو.</h1>
+        <p class="welcome-sub">به فضای هوشمند Zynovia خوش آمدی؛ جایی برای ایده‌های بزرگ،<br class="desktop-only"> پاسخ‌های دقیق و ساختن چیزهایی که هنوز وجود ندارند.</p>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="یک مسیر یادگیری برنامه‌نویسی از صفر تا پیشرفته برایم طراحی کن."><span>⌘</span><b>یادگیری و کدنویسی</b><small>از ایده تا اجرای پروژه</small><i>↗</i></button>
+          <button class="suggestion" data-prompt="برای یک استارتاپ تکنولوژی، پنج ایده خلاقانه و قابل اجرا پیشنهاد بده."><span>✧</span><b>ایده‌پردازی خلاق</b><small>ایده‌های تازه و متفاوت</small><i>↗</i></button>
+          <button class="suggestion" data-prompt="مفهوم شبکه‌های عصبی را ساده اما دقیق توضیح بده."><span>⌬</span><b>کشف دانش</b><small>موضوعات پیچیده، ساده‌شده</small><i>↗</i></button>
+        </div>
+      </section>
+
+      <section class="chat-area hidden" id="chatArea"><div class="messages" id="messages"></div></section>
+
+      <div class="composer-wrap">
+        <div class="composer">
+          <textarea id="prompt" rows="1" placeholder="هر چیزی که در ذهن داری بپرس..."></textarea>
+          <div class="composer-tools"><div class="tool-left"><button class="tool-btn" id="attachBtn" title="افزودن فایل">＋</button><span class="tool-hint">پاسخ‌ها ممکن است نیاز به بررسی داشته باشند</span></div><div class="tool-right"><span class="model-tag">ZYNOVIA · AI</span><button class="send-btn" id="sendBtn" aria-label="ارسال">↑</button></div></div>
+        </div>
+        <div class="disclaimer">Zynovia AI یک رابط نمایشی است؛ برای پاسخ هوشمند واقعی باید سرویس مدل به سرور متصل شود.</div>
+      </div>
+      <footer>POWERED BY <b>ZYNOVIA</b><span>نسخه آزمایشی ۰.۱</span></footer>
+    </main>
+  </div>
+  <input type="file" id="fileInput" hidden accept="image/*,.pdf,.txt,.doc,.docx">
+  <script src="app.js"></script>
+</body>
+</html>
